@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#241044">
+<title>Women Empowerment | Empower Her</title>
+<style>
+:root{--purple:#241044;--purple2:#35165d;--purple3:#512783;--gold:#e6c36a;--gold2:#f6dfa0;--cream:#fff9ed;--ink:#241b2e;--muted:#6d6277;--white:#fff;--green:#207a55;--red:#a8324b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,"Times New Roman",serif}button{font:inherit;cursor:pointer}.topbar{position:sticky;top:0;z-index:20;background:rgba(36,16,68,.97);color:white;border-bottom:2px solid var(--gold);padding:12px 4%;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-family:Arial,sans-serif;font-weight:800;letter-spacing:1.5px;color:var(--gold);font-size:clamp(15px,2.3vw,21px)}.topbar small{display:block;color:#eee2ff;font-size:11px;letter-spacing:2px;margin-top:3px}.top-actions{display:flex;gap:8px}.top-actions button,.navbtn{border:1px solid var(--gold);background:transparent;color:var(--gold2);padding:9px 13px;border-radius:24px;font-family:Arial,sans-serif;font-weight:700}.top-actions button:hover,.navbtn:hover{background:var(--gold);color:var(--purple)}
+.hero{min-height:390px;padding:65px 7% 55px;text-align:center;color:white;background:radial-gradient(circle at 50% 0%,#633b8d 0,#35165d 43%,#1d0d35 100%);position:relative;overflow:hidden}.hero:before,.hero:after{content:"✦";position:absolute;color:rgba(230,195,106,.28);font-size:100px}.hero:before{left:8%;top:25px}.hero:after{right:9%;bottom:20px}.eyebrow{color:var(--gold2);letter-spacing:4px;text-transform:uppercase;font:700 12px Arial,sans-serif}.hero h1{font-size:clamp(38px,7vw,72px);line-height:1.05;margin:17px 0;color:var(--gold2);text-shadow:0 4px 18px #140821}.hero p{max-width:760px;margin:0 auto 25px;font:17px/1.7 Arial,sans-serif;color:#f4ebff}.goldbtn{border:0;border-radius:30px;background:linear-gradient(135deg,#f7e5a8,#d4a93e);color:#28133f;padding:13px 25px;font:800 14px Arial,sans-serif;box-shadow:0 7px 20px #10051f66}.goldbtn:hover{transform:translateY(-2px)}
+.progress-wrap{height:5px;background:#e8dff0}.progress{height:5px;width:0;background:var(--gold);transition:width .3s}.shell{max-width:1100px;margin:0 auto;padding:30px 18px 60px}.section-head{text-align:center;margin:0 auto 25px}.section-head .eyebrow{color:#956c20}.section-head h2{font-size:clamp(28px,4vw,42px);color:var(--purple);margin:9px 0}.section-head p{font:15px/1.6 Arial,sans-serif;color:var(--muted);max-width:760px;margin:auto}.panel{background:white;border:1px solid #eadfc9;border-radius:20px;padding:clamp(20px,4vw,36px);box-shadow:0 12px 35px #32164a12}.content{font:16px/1.8 Arial,sans-serif}.content h3{font-family:Georgia,serif;color:var(--purple);font-size:24px;margin:22px 0 8px}.content p{margin:9px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;margin:20px 0}.tile{background:linear-gradient(145deg,#fffdf8,#f8efff);border:1px solid #e9d9b8;border-radius:16px;padding:19px}.tile .symbol{font-size:28px}.tile h3{font-size:20px;margin:8px 0;color:var(--purple)}.tile p{font:14px/1.65 Arial,sans-serif;color:#5e5366;margin:0}.callout{border-left:5px solid var(--gold);background:#fff8e6;padding:15px 18px;border-radius:8px;margin:18px 0;font:15px/1.7 Arial,sans-serif}.timeline{border-left:3px solid var(--gold);margin:25px 0 15px 12px;padding-left:22px}.timeitem{position:relative;margin:0 0 22px}.timeitem:before{content:"";position:absolute;width:13px;height:13px;border-radius:50%;background:var(--purple3);border:3px solid var(--gold);left:-31px;top:5px}.timeitem strong{color:var(--purple);font-size:19px}.pill{display:inline-block;border-radius:20px;padding:5px 10px;background:#efe5fa;color:#512783;font:700 11px Arial,sans-serif;letter-spacing:.5px}
+.navrow{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:25px 0 0;flex-wrap:wrap}.navbtn{background:var(--purple);color:white;border-color:var(--purple);padding:12px 20px}.navbtn:disabled{opacity:.35;cursor:not-allowed}.navbtn.gold{background:var(--gold);border-color:var(--gold);color:var(--purple)}.steptext{font:700 12px Arial,sans-serif;color:var(--muted);letter-spacing:1px}.section{display:none;animation:fade .35s ease}.section.active{display:block}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.quiz-area{background:radial-gradient(circle at top,#48236f,#1b0c32 75%);border:3px solid var(--gold);border-radius:22px;padding:clamp(17px,4vw,32px);color:white;box-shadow:0 15px 40px #1b0c3240}.quiz-top{display:flex;justify-content:space-between;gap:10px;align-items:center;color:var(--gold2);font:700 12px Arial,sans-serif;letter-spacing:1.4px}.money-ladder{display:flex;gap:6px;flex-wrap:wrap;margin:17px 0}.money-ladder span{border:1px solid #8063a0;border-radius:9px;padding:7px 10px;font:700 12px Arial,sans-serif;color:#e8dafa}.money-ladder span.current{background:var(--gold);color:#241044;border-color:var(--gold)}.question-box{border:2px solid var(--gold);border-radius:50px 50px 18px 18px;padding:25px 20px;text-align:center;background:#2d1550;margin:16px 0 20px}.question-box h3{font-size:clamp(19px,3vw,26px);line-height:1.4;margin:0;color:white}.answers{display:grid;grid-template-columns:1fr 1fr;gap:12px}.answer{border:1px solid #a68bc3;border-radius:28px;background:#35185a;color:white;text-align:left;padding:14px 17px;font:15px/1.4 Arial,sans-serif;min-height:58px}.answer b{color:var(--gold);margin-right:9px}.answer:hover:not(:disabled){background:#56317c}.answer:disabled{cursor:default;opacity:.92}.answer.correct{background:#176346;border-color:#72d5a8}.answer.wrong{background:#8d2941;border-color:#ff9bb0}.feedback{min-height:62px;margin:16px 0 0;text-align:center;font:700 18px/1.5 Arial,sans-serif;color:var(--gold2)}.feedback small{display:block;font:13px/1.5 Arial,sans-serif;color:#eadff5;margin-top:4px}.quiz-controls{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px;flex-wrap:wrap}.quiz-controls button{border:1px solid var(--gold);border-radius:25px;padding:10px 18px;background:var(--gold);color:var(--purple);font-weight:800}.quiz-controls button:disabled{opacity:.35;cursor:not-allowed}.result{text-align:center;padding:24px 10px}.result .score{font-size:58px;color:var(--gold2);font-weight:800}.result h3{font-size:28px;color:white}.result p{font:15px/1.6 Arial,sans-serif;color:#eee}.option-note{font:12px/1.5 Arial,sans-serif;color:#d8c9e7;margin-top:10px}
+.pledge-box{text-align:center;background:linear-gradient(135deg,#fff8e6,#f5eafa);border:1px solid #e5d2a5;border-radius:18px;padding:25px}.pledge-box blockquote{font-size:clamp(19px,3vw,25px);line-height:1.55;color:var(--purple);margin:8px auto 20px;max-width:800px}.pledge-box label{font:14px Arial,sans-serif;display:block;margin:15px}.pledge-box input{accent-color:var(--purple);width:18px;height:18px;vertical-align:middle}.pledge-box button{margin-top:8px}
+footer{background:var(--purple);color:#eee4f7;text-align:center;padding:24px 15px;border-top:3px solid var(--gold);font:13px/1.6 Arial,sans-serif}footer strong{color:var(--gold2)}
+@media(max-width:620px){.topbar{padding:10px 12px}.top-actions button{padding:8px 10px;font-size:12px}.hero{min-height:340px;padding:55px 18px}.answers{grid-template-columns:1fr}.question-box{border-radius:25px}.money-ladder span{font-size:10px;padding:6px 8px}.shell{padding:23px 13px 45px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">✦ WOMEN EMPOWERMENT <small>EMPOWER HER • EDUCATE HER • RESPECT HER</small></div>
+  <div class="top-actions"><button id="soundToggle" type="button" aria-pressed="true">🔊 Voice On</button><button type="button" onclick="goHome()">⌂ Home</button></div>
+</header>
+<div class="progress-wrap"><div class="progress" id="progress"></div></div>
+
+<section class="hero" id="hero">
+  <div class="eyebrow">A step towards equality</div>
+  <h1>Women<br>Empowerment</h1>
+  <p>When women are empowered, families, communities and societies grow stronger. Let us learn about equality, rights, opportunities and respect.</p>
+  <button class="goldbtn" onclick="startJourney()">START THE JOURNEY →</button>
+</section>
+
+<main class="shell">
+<section class="section active" data-title="Home Page">
+  <div class="section-head"><div class="eyebrow">Welcome</div><h2>Every Woman Deserves a Voice</h2><p>Women empowerment means creating a world where every woman and girl can make choices, access opportunities and live with dignity.</p></div>
+  <div class="panel content">
+    <div class="grid">
+      <article class="tile"><div class="symbol">📚</div><h3>Education</h3><p>Equal access to quality education builds confidence, knowledge and independence.</p></article>
+      <article class="tile"><div class="symbol">⚖️</div><h3>Equality</h3><p>Women and men deserve equal rights, respect and opportunities.</p></article>
+      <article class="tile"><div class="symbol">💼</div><h3>Opportunity</h3><p>Fair opportunities in work, leadership and decision-making help everyone progress.</p></article>
+      <article class="tile"><div class="symbol">🛡️</div><h3>Safety & Dignity</h3><p>Everyone deserves to live free from discrimination, harassment and violence.</p></article>
+    </div>
+    <div class="callout"><strong>Remember:</strong> Empowerment is not about one gender being above another. It is about equal rights, equal chances and mutual respect.</div>
+  </div>
+</section>
+
+<section class="section" data-title="Quick Overview">
+  <div class="section-head"><div class="eyebrow">Section 02</div><h2>Quick Overview</h2><p>Understand the meaning and importance of women empowerment.</p></div>
+  <div class="panel content">
+    <h3>What is Women Empowerment?</h3>
+    <p>Women empowerment is the process of giving women equal rights, opportunities, resources, confidence and freedom to make decisions about their own lives. It includes social, educational, economic, political and legal empowerment.</p>
+    <h3>Why is it important?</h3>
+    <ul><li>It promotes equality and social justice.</li><li>It improves access to education and healthcare.</li><li>It supports financial independence.</li><li>It increases women's participation in leadership and public life.</li><li>It helps reduce discrimination and harmful social practices.</li></ul>
+    <div class="callout">A society progresses when every person gets the chance to learn, work, lead and make informed choices.</div>
+  </div>
+</section>
+
+<section class="section" data-title="Myth vs Reality">
+  <div class="section-head"><div class="eyebrow">Section 03</div><h2>Myth vs Reality</h2><p>Let us challenge common stereotypes with facts and fairness.</p></div>
+  <div class="grid">
+    <article class="tile"><span class="pill">MYTH</span><h3>Only men can be leaders.</h3><p>Leadership depends on skills, experience and integrity—not gender.</p><div class="callout"><strong>REALITY:</strong> Women can lead in every field.</div></article>
+    <article class="tile"><span class="pill">MYTH</span><h3>Girls do not need higher education.</h3><p>Education helps every person develop knowledge and independence.</p><div class="callout"><strong>REALITY:</strong> Every child deserves equal education.</div></article>
+    <article class="tile"><span class="pill">MYTH</span><h3>Household work is only women's duty.</h3><p>Home responsibilities are shared responsibilities.</p><div class="callout"><strong>REALITY:</strong> Everyone can contribute to family life.</div></article>
+    <article class="tile"><span class="pill">MYTH</span><h3>Some careers are only for men.</h3><p>Ability and interest—not gender—should guide career choices.</p><div class="callout"><strong>REALITY:</strong> All careers should be open to everyone.</div></article>
+  </div>
+</section>
+
+<section class="section" data-title="Know Your Rights">
+  <div class="section-head"><div class="eyebrow">Section 04</div><h2>Know Your Rights</h2><p>Important constitutional protections and laws in India.</p></div>
+  <div class="panel content">
+    <div class="grid">
+      <article class="tile"><h3>Article 14</h3><p>Equality before the law and equal protection of the laws.</p></article>
+      <article class="tile"><h3>Article 15</h3><p>Prohibits discrimination on grounds including sex; it also allows special provisions for women and children.</p></article>
+      <article class="tile"><h3>Article 16</h3><p>Equality of opportunity in matters of public employment.</p></article>
+      <article class="tile"><h3>Article 39(d)</h3><p>Directs the State towards equal pay for equal work for men and women.</p></article>
+    </div>
+    <h3>Some important laws</h3>
+    <ul>
+      <li><strong>Protection of Women from Domestic Violence Act, 2005:</strong> Provides civil protections and remedies for women facing domestic violence.</li>
+      <li><strong>Dowry Prohibition Act, 1961:</strong> Prohibits giving and taking dowry.</li>
+      <li><strong>Sexual Harassment of Women at Workplace Act, 2013:</strong> Provides a framework to prevent and address sexual harassment at workplaces.</li>
+      <li><strong>Prohibition of Child Marriage Act, 2006:</strong> Prohibits child marriage and provides legal remedies.</li>
+      <li><strong>Pre-Conception and Pre-Natal Diagnostic Techniques (PCPNDT) Act, 1994:</strong> Regulates prenatal diagnostic techniques and prohibits sex selection.</li>
+    </ul>
+    <div class="callout">This is a student-friendly overview, not legal advice. For a real incident, seek help from a trusted adult, qualified legal professional or appropriate authority.</div>
+  </div>
+</section>
+
+<section class="section" data-title="Historical Timeline">
+  <div class="section-head"><div class="eyebrow">Section 05</div><h2>Historical Timeline</h2><p>A brief journey through women's education, rights and participation in India.</p></div>
+  <div class="panel content">
+    <div class="timeline">
+      <div class="timeitem"><strong>Ancient India – Gargi</strong><p>Gargi Vachaknavi is remembered in ancient texts for her philosophical questions and participation in intellectual debates.</p></div>
+      <div class="timeitem"><strong>1848 – Girls' Education</strong><p>Savitribai Phule and Jyotirao Phule helped establish a pioneering school for girls in Pune.</p></div>
+      <div class="timeitem"><strong>1917 – Women's Political Voice</strong><p>Indian women increasingly organised and advocated for political representation and rights.</p></div>
+      <div class="timeitem"><strong>1950 – Constitution of India</strong><p>The Constitution came into effect, establishing equality and fundamental rights.</p></div>
+      <div class="timeitem"><strong>1992–93 – Local Representation</strong><p>The 73rd and 74th Constitutional Amendments provided for reservation of seats for women in Panchayats and Municipalities.</p></div>
+      <div class="timeitem"><strong>Today</strong><p>Women continue to contribute and lead in education, science, sports, healthcare, public service and many other fields.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" data-title="KBC Quiz Challenge">
+  <div class="section-head"><div class="eyebrow">Special Quiz Round</div><h2>Women Empowerment Quiz</h2><p>7 questions • 4 options • One answer at a time. Choose carefully!</p></div>
+  <div class="quiz-area" id="quizArea">
+    <div class="quiz-top"><span>✦ EMPOWER HER QUIZ</span><span id="qCount">QUESTION 1 / 7</span></div>
+    <div class="money-ladder" id="ladder"></div>
+    <div id="quizPlay">
+      <div class="question-box"><h3 id="question">Loading question...</h3></div>
+      <div class="answers" id="answers"></div>
+      <div class="feedback" id="feedback" aria-live="polite">अपना जवाब चुनिए।</div>
+      <div class="quiz-controls"><span class="option-note">Choose one option to lock your answer.</span><button id="quizNext" disabled onclick="nextQuestion()">NEXT QUESTION →</button></div>
+    </div>
+    <div id="quizResult" class="result" hidden></div>
+  </div>
+  <p class="option-note">Voice feedback uses your device's available Hindi speech voice. Voice availability and voice type depend on your browser/device; if no suitable voice is installed, the on-screen message will still appear.</p>
+</section>
+
+<section class="section" data-title="Case Studies">
+  <div class="section-head"><div class="eyebrow">Section 07</div><h2>Case Studies</h2><p>Three everyday situations to think about equality and empowerment.</p></div>
+  <div class="grid">
+    <article class="tile"><span class="pill">CASE 01 • EDUCATION</span><h3>A Student's Dream</h3><p>Riya wants to continue her studies, but her family believes her brother's education should come first.</p><p><strong>Learning point:</strong> Girls and boys deserve equal opportunities to learn. Families and communities can support both children's aspirations.</p></article>
+    <article class="tile"><span class="pill">CASE 02 • WORKPLACE</span><h3>Equal Opportunity</h3><p>Meena has the skills for a leadership role, but her colleagues assume a woman cannot manage a team.</p><p><strong>Learning point:</strong> Decisions should be based on ability, performance and fair criteria—not stereotypes.</p></article>
+    <article class="tile"><span class="pill">CASE 03 • SHARED RESPONSIBILITY</span><h3>A Supportive Family</h3><p>After work, both partners share household tasks and support each other's goals.</p><p><strong>Learning point:</strong> Respect, communication and shared responsibilities strengthen families.</p></article>
+  </div>
+</section>
+
+<section class="section" data-title="Prevention & Solutions">
+  <div class="section-head"><div class="eyebrow">Section 08</div><h2>Prevention & Solutions</h2><p>Practical steps that can help create a more equal society.</p></div>
+  <div class="panel content">
+    <div class="grid">
+      <article class="tile"><div class="symbol">🎓</div><h3>Promote Education</h3><p>Ensure equal access to education, digital learning and skill development.</p></article>
+      <article class="tile"><div class="symbol">🤝</div><h3>Challenge Discrimination</h3><p>Speak up respectfully against unfair treatment and gender stereotypes.</p></article>
+      <article class="tile"><div class="symbol">💰</div><h3>Support Economic Independence</h3><p>Encourage skills, fair employment, financial literacy and equal pay.</p></article>
+      <article class="tile"><div class="symbol">🏛️</div><h3>Increase Participation</h3><p>Support women's participation in leadership and decision-making.</p></article>
+      <article class="tile"><div class="symbol">🧑‍🤝‍🧑</div><h3>Share Responsibilities</h3><p>Share care work and household responsibilities fairly.</p></article>
+      <article class="tile"><div class="symbol">🛡️</div><h3>Build Safe Spaces</h3><p>Promote respectful homes, schools, workplaces and public spaces.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" data-title="Equality Pledge">
+  <div class="section-head"><div class="eyebrow">Section 09</div><h2>Equality Pledge</h2><p>A promise to practise equality in everyday life.</p></div>
+  <div class="pledge-box">
+    <div class="eyebrow">MY PLEDGE</div>
+    <blockquote>“I pledge to respect every person, support equal opportunities, reject discrimination and help create a society where every woman and girl can learn, grow, lead and live with dignity.”</blockquote>
+    <label><input type="checkbox" id="pledgeCheck"> I have read and agree with this pledge.</label>
+    <button class="goldbtn" onclick="takePledge()">I TAKE THE PLEDGE ✦</button>
+    <p id="pledgeMessage" aria-live="polite"></p>
+  </div>
+</section>
+
+<section class="section" data-title="Awareness Messages">
+  <div class="section-head"><div class="eyebrow">Section 10</div><h2>Awareness Messages</h2><p>Small messages can inspire meaningful change.</p></div>
+  <div class="grid">
+    <article class="tile"><h3>Educate Every Girl</h3><p>Education is a right, not a privilege.</p></article>
+    <article class="tile"><h3>Respect Her Choices</h3><p>Every woman deserves dignity and the freedom to make informed decisions.</p></article>
+    <article class="tile"><h3>Equality Starts at Home</h3><p>Share responsibilities and encourage every family member's dreams.</p></article>
+    <article class="tile"><h3>Break Stereotypes</h3><p>Talent, courage and ambition have no gender.</p></article>
+    <article class="tile"><h3>Support Her Voice</h3><p>Listen, include and respect women in every decision that affects them.</p></article>
+    <article class="tile"><h3>Empowerment Is Everyone's Work</h3><p>A fair society is built when everyone takes responsibility.</p></article>
+  </div>
+</section>
+
+<section class="section" data-title="Inspiring Women">
+  <div class="section-head"><div class="eyebrow">Extra Section 01</div><h2>Inspiring Women</h2><p>Women whose work helped shape learning, equality and public life.</p></div>
+  <div class="grid">
+    <article class="tile"><h3>Gargi Vachaknavi</h3><p>Remembered in the Upanishadic tradition for her philosophical questions and participation in debates.</p></article>
+    <article class="tile"><h3>Savitribai Phule</h3><p>A pioneering educator and social reformer who worked to expand education for girls and marginalised communities.</p></article>
+    <article class="tile"><h3>Rani Lakshmibai</h3><p>A historical leader remembered for her role in the 1857 uprising.</p></article>
+    <article class="tile"><h3>Kalpana Chawla</h3><p>An astronaut of Indian origin who became an inspiration for students interested in science and space.</p></article>
+    <article class="tile"><h3>Mary Kom</h3><p>Indian boxer and multiple-time world champion, recognised for her achievements in sport.</p></article>
+    <article class="tile"><h3>Dr. Muthulakshmi Reddy</h3><p>Physician and social reformer who worked for women's health and social change.</p></article>
+  </div>
+</section>
+
+<section class="section" data-title="Women Achievers">
+  <div class="section-head"><div class="eyebrow">Extra Section 02</div><h2>Women Achievers</h2><p>Examples of women's contributions across different fields.</p></div>
+  <div class="grid">
+    <article class="tile"><div class="symbol">🔬</div><h3>Science & Space</h3><p>Women scientists, researchers and astronauts expand knowledge and inspire innovation.</p></article>
+    <article class="tile"><div class="symbol">🏅</div><h3>Sports</h3><p>Women athletes demonstrate discipline, teamwork and excellence on national and international stages.</p></article>
+    <article class="tile"><div class="symbol">🏥</div><h3>Healthcare</h3><p>Women doctors, nurses, researchers and community health workers strengthen healthcare systems.</p></article>
+    <article class="tile"><div class="symbol">📖</div><h3>Education</h3><p>Teachers, scholars and students help create knowledge and opportunity for future generations.</p></article>
+    <article class="tile"><div class="symbol">🏛️</div><h3>Public Leadership</h3><p>Women contribute to governance, law, community leadership and public service.</p></article>
+    <article class="tile"><div class="symbol">💡</div><h3>Business & Innovation</h3><p>Entrepreneurs and innovators create jobs, services and solutions to everyday challenges.</p></article>
+  </div>
+</section>
+
+<section class="section" data-title="Equality Challenge">
+  <div class="section-head"><div class="eyebrow">Extra Section 03</div><h2>Equality Challenge</h2><p>Think about what equality looks like in everyday life.</p></div>
+  <div class="panel content">
+    <h3>Quick reflection</h3>
+    <p>Choose the statement that best supports gender equality:</p>
+    <div class="grid">
+      <button class="answer" style="color:var(--ink);background:#fff8e6" onclick="challenge(this,false)">A. Only boys should choose science.</button>
+      <button class="answer" style="color:var(--ink);background:#fff8e6" onclick="challenge(this,true)">B. Everyone should be free to choose a subject based on interest and ability.</button>
+      <button class="answer" style="color:var(--ink);background:#fff8e6" onclick="challenge(this,false)">C. Household work is only for women.</button>
+      <button class="answer" style="color:var(--ink);background:#fff8e6" onclick="challenge(this,false)">D. Leadership depends on gender.</button>
+    </div>
+    <div id="challengeFeedback" class="callout" aria-live="polite">Select one statement to see the explanation.</div>
+  </div>
+</section>
+
+<div class="navrow">
+  <button class="navbtn" id="prevBtn" onclick="previousSection()" disabled>← BACK</button>
+  <span class="steptext" id="stepText">SECTION 1 OF 13</span>
+  <button class="navbtn gold" id="nextBtn" onclick="nextSection()">NEXT →</button>
+</div>
+</main>
+<footer><strong>WOMEN EMPOWERMENT</strong><br>Empower Her • Educate Her • Respect Her<br><span>Learning begins with awareness. Equality grows through action.</span></footer>
+
+<script>
+const sections=[...document.querySelectorAll('.section')];
+let current=0, voiceOn=true, answered=new Array(sections.length).fill(false);
+const progress=document.getElementById('progress');
+function showSection(index){
+  current=Math.max(0,Math.min(sections.length-1,index));
+  sections.forEach((s,i)=>s.classList.toggle('active',i===current));
+  document.getElementById('prevBtn').disabled=current===0;
+  document.getElementById('nextBtn').textContent=current===sections.length-1?'FINISH ✓':'NEXT →';
+  document.getElementById('stepText').textContent=`SECTION ${current+1} OF ${sections.length}`;
+  progress.style.width=((current+1)/sections.length*100)+'%';
+  document.getElementById('hero').style.display=current===0?'block':'none';
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function startJourney(){showSection(0);document.querySelector('.shell').scrollIntoView({behavior:'smooth'});}
+function goHome(){showSection(0);}
+function nextSection(){
+  if(current===sections.length-1){showSection(0);return;}
+  if(current===5 && !quizFinished){document.getElementById('feedback').textContent='कृपया सभी 7 सवाल पूरे करें।';return;}
+  if(current===8 && !document.getElementById('pledgeCheck').checked){document.getElementById('pledgeMessage').textContent='पहले pledge पढ़कर checkbox चुनें।';return;}
+  showSection(current+1);
+}
+function previousSection(){showSection(current-1);}
+document.getElementById('soundToggle').addEventListener('click',()=>{
+  voiceOn=!voiceOn;
+  const b=document.getElementById('soundToggle');
+  b.textContent=voiceOn?'🔊 Voice On':'🔇 Voice Off';
+  b.setAttribute('aria-pressed',String(voiceOn));
+  if(!voiceOn && 'speechSynthesis' in window) speechSynthesis.cancel();
+});
+function speakHindi(text){
+  if(!voiceOn || !('speechSynthesis' in window)) return;
+  try{
+    speechSynthesis.cancel();
+    const utter=new SpeechSynthesisUtterance(text);
+    utter.lang='hi-IN'; utter.rate=.88; utter.pitch=.82; utter.volume=1;
+    const voices=speechSynthesis.getVoices();
+    const hindi=voices.filter(v=>v.lang && v.lang.toLowerCase().startsWith('hi'));
+    if(hindi.length){
+      const maleHints=/male|man|hemant|ravi|amit|madhur|arjun/i;
+      utter.voice=hindi.find(v=>maleHints.test(v.name))||hindi[0];
+    }
+    speechSynthesis.speak(utter);
+  }catch(e){/* On-screen feedback remains available if speech is unavailable. */}
+}
+
+const questions=[
+ {q:"Women empowerment mainly means:",a:["Giving women equal rights and opportunities","Giving women fewer choices","Limiting education to some people","Making decisions for all women"],c:0,why:"Empowerment supports equal rights, choices, dignity and opportunities."},
+ {q:"Which Article of the Indian Constitution guarantees equality before law?",a:["Article 14","Article 21A","Article 32","Article 370"],c:0,why:"Article 14 provides equality before the law and equal protection of the laws."},
+ {q:"Who is widely recognised as a pioneer of girls' education in India?",a:["Savitribai Phule","Kalpana Chawla","P. T. Usha","Sarojini Naidu"],c:0,why:"Savitribai Phule worked to expand education for girls in the 19th century."},
+ {q:"The Dowry Prohibition Act was enacted in which year?",a:["1950","1961","1976","2005"],c:1,why:"The Dowry Prohibition Act was enacted in 1961."},
+ {q:"What is an example of economic empowerment?",a:["Preventing women from working","Equal access to jobs and financial resources","Denying equal pay","Restricting skill training"],c:1,why:"Economic empowerment includes fair work opportunities, income and financial independence."},
+ {q:"Which law addresses sexual harassment of women at the workplace in India?",a:["Workplace Sexual Harassment Act, 2013","Right to Education Act, 2009","Consumer Protection Act, 2019","Forest Rights Act, 2006"],c:0,why:"The 2013 workplace law provides a framework to prevent and address sexual harassment."},
+ {q:"Which action best promotes gender equality at home?",a:["Sharing household responsibilities","Giving all decisions to one person","Stopping girls from studying","Treating chores as women's duty"],c:0,why:"Sharing responsibilities fairly promotes respect and equality."}
+];
+const ladder=["1","2","3","4","5","6","7"];
+let qIndex=0,score=0,quizFinished=false,locked=false;
+function renderLadder(){
+ document.getElementById('ladder').innerHTML=ladder.map((x,i)=>`<span class="${i===qIndex?'current':''}">Q${i+1}</span>`).join('');
+}
+function renderQuestion(){
+ locked=false;
+ const q=questions[qIndex];
+ document.getElementById('qCount').textContent=`QUESTION ${qIndex+1} / 7`;
+ document.getElementById('question').textContent=q.q;
+ document.getElementById('feedback').innerHTML='अपना जवाब चुनिए।';
+ document.getElementById('quizNext').disabled=true;
+ document.getElementById('quizNext').textContent=qIndex===6?'VIEW RESULT →':'NEXT QUESTION →';
+ document.getElementById('answers').innerHTML=q.a.map((a,i)=>`<button class="answer" data-i="${i}" onclick="selectAnswer(${i})"><b>${String.fromCharCode(65+i)}.</b>${a}</button>`).join('');
+ renderLadder();
+}
+function selectAnswer(i){
+ if(locked||quizFinished)return;
+ locked=true;
+ const q=questions[qIndex],correct=i===q.c;
+ document.querySelectorAll('#answers .answer').forEach((b,j)=>{
+   b.disabled=true;
+   if(j===q.c)b.classList.add('correct');
+   if(j===i&&!correct)b.classList.add('wrong');
+ });
+ if(correct){
+   score++;
+   document.getElementById('feedback').innerHTML='आप पास हुए! 🎉<small>'+q.why+'</small>';
+   speakHindi('आप पास हुए!');
+ }else{
+   document.getElementById('feedback').innerHTML='आप हारते हैं 7 करोड़ जीतने का मौका!<small>'+q.why+'</small>';
+   speakHindi('आप हारते हैं सात करोड़ जीतने का मौका!');
+ }
+ document.getElementById('quizNext').disabled=false;
+}
+function nextQuestion(){
+ if(!locked)return;
+ if(qIndex<questions.length-1){qIndex++;renderQuestion();}
+ else showResult();
+}
+function showResult(){
+ quizFinished=true;
+ document.getElementById('quizPlay').hidden=true;
+ const r=document.getElementById('quizResult');r.hidden=false;
+ let msg=score===7?'Outstanding! You are an equality champion.':score>=5?'Great work! Keep learning and spreading awareness.':score>=3?'Good effort! Review the topics and try again.':'Keep learning. Awareness grows with every step.';
+ r.innerHTML=`<div class="eyebrow">YOUR FINAL RESULT</div><div class="score">${score} / 7</div><h3>${score===7?'Excellent!':'Quiz Completed!'}</h3><p>${msg}</p><button class="goldbtn" onclick="restartQuiz()">PLAY AGAIN ↻</button>`;
+}
+function restartQuiz(){
+ qIndex=0;score=0;quizFinished=false;
+ document.getElementById('quizPlay').hidden=false;
+ document.getElementById('quizResult').hidden=true;
+ renderQuestion();
+}
+function takePledge(){
+ const m=document.getElementById('pledgeMessage');
+ if(document.getElementById('pledgeCheck').checked){m.textContent='Thank you! Your pledge for equality has been accepted. ✦';m.style.color='var(--green)';}
+ else{m.textContent='Please read the pledge and tick the checkbox first.';m.style.color='var(--red)';}
+}
+function challenge(btn,correct){
+ const f=document.getElementById('challengeFeedback');
+ f.textContent=correct?'Correct! Equal opportunity means everyone can choose a subject based on their interests and abilities.':'Not quite. Gender should never limit a person’s education, work or responsibilities.';
+ f.style.borderLeftColor=correct?'var(--green)':'var(--red)';
+}
+renderQuestion();
+showSection(0);
+</script>
+</body>
+</html>
